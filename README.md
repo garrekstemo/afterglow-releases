@@ -39,9 +39,6 @@ The first time it opens, Afterglow downloads its analysis engine, a few hundred 
 
 Afterglow checks for new versions when it starts, and shows a notice when one is available. You can also check yourself: **Afterglow > Check for Updates…** on a Mac, or **Help > Check for Updates…** on Windows. You can turn off the automatic check in **Settings > General**.
 
-To update, click **Download** in the notice, quit Afterglow, and install the new version the same way:
-
-- **Mac:** drag the new Afterglow into Applications and choose **Replace**. You may need to click **Open Anyway** again.
-- **Windows:** run the new installer. It replaces the old version.
+To update, click **Install and Relaunch** in the notice. Afterglow downloads the new version, asks you to save any open work, then quits, updates and opens again. On Windows a small installer window shows for a few seconds.
 
 Your settings and recent files carry over, and your data files are never touched.
